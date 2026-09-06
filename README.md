@@ -20,7 +20,7 @@ Upcoming Competitions - ICPC SoCal Regionals 2026
 </p>
 
 <p align="left">
-Current Competitions - Kaggle's Pokémon TCG AI
+Current Competitions -  NA
 <br>
 </p>
 
