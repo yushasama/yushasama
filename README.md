@@ -10,7 +10,7 @@ Read my <a href="https://koishite.ru/blog">blog</a>
 </p>
 
 <p align="left">
-Currently Studying - Chip Design, Distributed Systems, Optimization, Operating Systems, Advanced Algorithms
+Currently Studying - Chip Design, Distributed Systems, Concurrency, Operating Systems, Advanced Algorithms
 <br><br>
 </p>
 
