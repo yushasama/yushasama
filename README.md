@@ -3,7 +3,7 @@
 ###
 
 <p align="left">
-Software Engineer & Judoka. European cooking in my free time. Hardware when I'm bored.
+Software Engineer & Judoka. European cooking in my free time. Hardware or reverse engineering anti-bot when I'm bored.
 <br><br>
 Read my <a href="https://koishite.ru/blog">blog</a>
 <br><br>
