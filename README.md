@@ -10,12 +10,12 @@ Read my <a href="https://koishite.ru/blog">blog</a>
 </p>
 
 <p align="left">
-Currently Studying - Chip Design, Distributed Systems, Concurrency, Operating Systems, Advanced Algorithms
+Currently Studying - Chip Design, Game Playing Agents (Poker & Riichi Mahjong)
 <br><br>
 </p>
 
 <p align="left">
-Upcoming Competitions - ICPC SoCal Regionals 2026
+Upcoming Competitions - NA
 <br><br>
 </p>
 
